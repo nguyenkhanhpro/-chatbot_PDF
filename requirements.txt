@@ -1,0 +1,7 @@
+gradio
+PyPDF2
+sentence-transformers
+faiss-cpu
+langchain
+transformers
+torch
